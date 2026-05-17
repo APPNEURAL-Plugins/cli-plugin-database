@@ -1,4 +1,4 @@
-# @appneural/plugin-database
+# @appneural/cli-plugin-database
 
 plugin-database plugin for APPNEURAL CLI
 
